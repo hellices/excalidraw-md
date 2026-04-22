@@ -1,0 +1,12 @@
+.vscodeignore
+.vscode/
+src/
+preview/
+node_modules/
+esbuild.mjs
+tsconfig.json
+test.md
+*.map
+.gitignore
+.git/
+LICENSE

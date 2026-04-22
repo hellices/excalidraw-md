@@ -1,0 +1,46 @@
+{
+  "name": "excalidraw-md",
+  "displayName": "Excalidraw Markdown Preview",
+  "description": "Render Excalidraw diagrams in VS Code Markdown preview using ```excalidraw code blocks",
+  "version": "0.1.0",
+  "publisher": "hellices",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hellices/excalidraw-md"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "markdown.markdownItPlugins": true,
+    "markdown.previewScripts": [
+      "./dist/preview.js"
+    ],
+    "markdown.previewStyles": [
+      "./media/style.css"
+    ]
+  },
+  "scripts": {
+    "build": "node esbuild.mjs",
+    "build:prod": "node esbuild.mjs --prod",
+    "watch": "node esbuild.mjs --watch"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.0.0",
+    "@types/vscode": "^1.80.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "roughjs": "^4.6.6"
+  }
+}
